@@ -1,5 +1,7 @@
 All distinct values should be separated by a semicolon ( ; ). For example: "Gender identity issues; Anxiety/panic; Depression"
 
+When editing the spreadsheet that fuels this site, it's important to conform to standards in a few key fields. These standards are listed below. As you edit, make sure to use these options exactly, including the correct case.
+
 **type**
 
 1. Physician
