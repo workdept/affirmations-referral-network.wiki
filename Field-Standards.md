@@ -10,7 +10,7 @@
 8. Acupuncturist
 9. Specialist
 
-**Other Specialties and Sensitivities:**
+**specialties**
 
 1. Gender identity issues
 1. Lesbian issues
@@ -32,7 +32,7 @@
 1. Marriage/relationships issues
 1. Family issues
 
-County
+**county**
 
 1. Oakland
 1. Wayne
@@ -41,38 +41,54 @@ County
 1. St. Clair
 1. Kent
 
-Sexual/attractional orientation of provider:
-Biesexual/biattractional
-Gay/Lesbian
-Heterosexual
-Pansexual
-Queer
-Same Gender Loving
-Sex/gender identity of provider:
-Female
-Genderqueer
-Intersex
-Male
-Queer
-Transgender (female to male)
-Transgender (male to female)
-Two-spirit
-Race/ethnicity identity of provider:
-American Indian or Alaska Native
-Asian
-Black or African American
-Hispanic or Latino/a
-Middle Eastern/Arab
-Native Hawaiian or Pacific Islander
-White
-Languages Spoken:
-English
-Arabic
-Spanish
-Near a bus line?
-Yes
-Has completed Affirmations' cultural competency training(s) for health providers?
-Yes
-Offers low-income accommodations?
-Yes
+**orientation**
+
+1. Biesexual/biattractional
+1. Gay/Lesbian
+1. Heterosexual
+1. Pansexual
+1. Queer
+1. Same Gender Loving
+
+**sex_gender_identity**
+
+1. Female
+1. Genderqueer
+1. Intersex
+1. Male
+1. Queer
+1. Transgender (female to male)
+1. Transgender (male to female)
+1. Two-spirit
+
+**race**
+
+1. American Indian or Alaska Native
+1. Asian
+1. Black or African American
+1. Hispanic or Latino/a
+1. Middle Eastern/Arab
+1. Native Hawaiian or Pacific Islander
+1. White
+
+**languages**
+
+1. English
+1. Arabic
+1. Spanish
+
+**near_bus**
+
+1. TRUE
+1. FALSE
+
+**completed_cultural_competency_training**
+
+1. TRUE
+1. FALSE
+
+**low_income**
+
+1. TRUE
+1. FALSE
 
