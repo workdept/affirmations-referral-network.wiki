@@ -1,4 +1,4 @@
-All separate values should be separated by a semicolon ( ; ).
+All distinct values should be separated by a semicolon ( ; ). For example: "Gender identity issues; Anxiety/panic; Depression"
 
 **type**
 
@@ -24,7 +24,7 @@ All separate values should be separated by a semicolon ( ; ).
 1. Can prescribe hormones
 1. Can monitor hormones
 1. Addiction issues
-1. Substance Abuse
+1. Substance abuse
 1. Eating disorders
 1. Anxiety/panic
 1. Chronic illness
@@ -46,11 +46,11 @@ All separate values should be separated by a semicolon ( ; ).
 **orientation**
 
 1. Biesexual/biattractional
-1. Gay/Lesbian
+1. Gay/lesbian
 1. Heterosexual
 1. Pansexual
 1. Queer
-1. Same Gender Loving
+1. Same gender loving
 
 **sex_gender_identity**
 
@@ -93,4 +93,3 @@ All separate values should be separated by a semicolon ( ; ).
 
 1. TRUE
 1. FALSE
-
