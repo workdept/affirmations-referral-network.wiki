@@ -1,3 +1,5 @@
+All separate values should be separated by a semicolon ( ; ).
+
 **type**
 
 1. Physician
