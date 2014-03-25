@@ -1,41 +1,46 @@
 **type**
+
 1. Physician
-1. Mental health practitioner
-1. Chemical dependency professional
-1. Dentist
-1. Chiropractor
-1. OB/GYN, midwife, doula
-1. Massage therapist
-1. Acupuncturist
-1. Specialist
+2. Mental health practitioner
+3. Chemical dependency professional
+4. Dentist
+5. Chiropractor
+6. OB/GYN, midwife, doula
+7. Massage therapist
+8. Acupuncturist
+9. Specialist
 
 **Other Specialties and Sensitivities:**
-Gender identity issues
-Lesbian issues
-Gay issues
-Queer issues
-Bisexual issues
-Sexual assault
-Intimate partner violence/domestic violence
-Can prescribe hormones
-Can monitor hormones
-Addiction issues
-Substance Abuse
-Eating disorders
-Anxiety/panic
-Chronic illness
-HIV/AIDS
-Depression
-Grief/loss
-Marriage/relationships issues
-Family issues
-County:
-Oakland
-Wayne
-Macomb
-Washtenaw
-St. Clair
-Kent
+
+1. Gender identity issues
+1. Lesbian issues
+1. Gay issues
+1. Queer issues
+1. Bisexual issues
+1. Sexual assault
+1. Intimate partner violence/domestic violence
+1. Can prescribe hormones
+1. Can monitor hormones
+1. Addiction issues
+1. Substance Abuse
+1. Eating disorders
+1. Anxiety/panic
+1. Chronic illness
+1. HIV/AIDS
+1. Depression
+1. Grief/loss
+1. Marriage/relationships issues
+1. Family issues
+
+County
+
+1. Oakland
+1. Wayne
+1. Macomb
+1. Washtenaw
+1. St. Clair
+1. Kent
+
 Sexual/attractional orientation of provider:
 Biesexual/biattractional
 Gay/Lesbian
