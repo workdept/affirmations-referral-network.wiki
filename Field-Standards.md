@@ -80,6 +80,11 @@ When editing the spreadsheet that fuels this site, it's important to conform to 
 1. English
 1. Arabic
 1. Spanish
+1. French
+1. German
+1. Hebrew
+1. Yiddish
+1. Urdi
 
 **near_bus**
 
