@@ -1,6 +1,6 @@
-All distinct values should be separated by a semicolon ( ; ). For example: "Gender identity issues; Anxiety/panic; Depression"
+All distinct values should be separated by a semicolon ( ; ). For example: "Gender identity issues; Anxiety/panic; Depression". Do not allow extra spaces in any field values.
 
-When editing the spreadsheet that fuels this site, it's important to conform to standards in a few key fields. These standards are listed below. As you edit, make sure to use these options exactly, including the correct case.
+When editing the spreadsheet that fuels this site, it's important to conform to standards in some key fields. These standards are listed below. As you edit, make sure to use these options exactly, including the correct case.
 
 **type**
 
@@ -9,8 +9,8 @@ When editing the spreadsheet that fuels this site, it's important to conform to 
 3. Chemical dependency professional
 4. Dentist
 5. Chiropractor
-6. OB/GYN, midwife, doula
-7. Massage therapist
+6. OB/GYN, Midwife, and/or Doula
+7. Massage Therapist
 8. Acupuncturist
 9. Specialist
 
@@ -43,16 +43,16 @@ When editing the spreadsheet that fuels this site, it's important to conform to 
 1. Macomb
 1. Washtenaw
 1. St. Clair
-1. Kent
+1. Monroe
 
 **orientation**
 
-1. Biesexual/biattractional
-1. Gay/lesbian
+1. Biesexual/Biattractional
+1. Gay/Lesbian
 1. Heterosexual
 1. Pansexual
 1. Queer
-1. Same gender loving
+1. Same Gender Loving
 
 **sex_gender_identity**
 
@@ -74,6 +74,7 @@ When editing the spreadsheet that fuels this site, it's important to conform to 
 1. Middle Eastern/Arab
 1. Native Hawaiian or Pacific Islander
 1. White
+1. Jewish
 
 **languages**
 
