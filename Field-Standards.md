@@ -2,7 +2,17 @@ All distinct values should be separated by a semicolon ( ; ). For example: "Gend
 
 When editing the spreadsheet that fuels this site, it's important to conform to standards in some key fields. These standards are listed below. As you edit, make sure to use these options exactly, including the correct case.
 
+**provider name**
+
+Use proper capitalization, and include a comma before any professional identifiers. Example: _Steven J. Hanley, Ph.D._
+
+**agency name**
+
+Use proper capitalization.
+
 **type**
+
+Choose one of the following options below, and enter it exactly. If a provider is more than one type, use a semicolon in between each. Example: _Mental Health Practitioner; Specialist_
 
 1. Physician
 2. Mental health practitioner
@@ -13,6 +23,30 @@ When editing the spreadsheet that fuels this site, it's important to conform to 
 7. Massage Therapist
 8. Acupuncturist
 9. Specialist
+
+**orientation**
+
+Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Gay/Lesbian; Queer_
+
+1. Biesexual/Biattractional
+1. Gay/Lesbian
+1. Heterosexual
+1. Pansexual
+1. Queer
+1. Same Gender Loving
+
+**sex gender identity**
+
+Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Genderqueer; Two-spirit_
+
+1. Female
+1. Genderqueer
+1. Intersex
+1. Male
+1. Queer
+1. Transgender (female to male)
+1. Transgender (male to female)
+1. Two-spirit
 
 **specialties**
 
@@ -45,25 +79,6 @@ When editing the spreadsheet that fuels this site, it's important to conform to 
 1. St. Clair
 1. Monroe
 
-**orientation**
-
-1. Biesexual/Biattractional
-1. Gay/Lesbian
-1. Heterosexual
-1. Pansexual
-1. Queer
-1. Same Gender Loving
-
-**sex_gender_identity**
-
-1. Female
-1. Genderqueer
-1. Intersex
-1. Male
-1. Queer
-1. Transgender (female to male)
-1. Transgender (male to female)
-1. Two-spirit
 
 **race**
 
