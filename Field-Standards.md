@@ -12,7 +12,7 @@ Use proper capitalization.
 
 ### type
 
-Choose one of the options below, and enter it exactly. If a provider is more than one type, use a semicolon in between each. Example: _Mental Health Practitioner; Specialist_
+Choose one of the options below, and enter it exactly. If a provider is more than one type, use a semicolon in between each. Example: _Mental Health Practitioner; Physician_
 
 1. Physician
 1. Mental Health Practitioner
@@ -165,11 +165,11 @@ Choose one or more of the options options below, and enter them exactly. If a pr
 1. Gay issues
 1. Queer issues
 1. Bisexual issues
+1. Addiction issues
+1. Marriage/relationships issues
+1. Family issues
 1. Sexual assault
 1. Intimate partner violence/domestic violence
-1. Can prescribe hormones
-1. Can monitor hormones
-1. Addiction issues
 1. Substance abuse
 1. Eating disorders
 1. Anxiety/panic
@@ -177,8 +177,8 @@ Choose one or more of the options options below, and enter them exactly. If a pr
 1. HIV/AIDS
 1. Depression
 1. Grief/loss
-1. Marriage/relationships issues
-1. Family issues
+1. Prescribe PrEP
+1. Prescribe hormones
 
 ### trainings
 
