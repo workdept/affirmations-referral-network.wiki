@@ -15,14 +15,13 @@ Use proper capitalization.
 Choose one of the options below, and enter it exactly. If a provider is more than one type, use a semicolon in between each. Example: _Mental Health Practitioner; Specialist_
 
 1. Physician
-2. Mental Health Practitioner
-3. Chemical Dependency Professional
-4. Dentist
-5. Chiropractor
-6. OB/GYN, Midwife, and/or Doula
-7. Massage Therapist
-8. Acupuncturist
-9. Other Provider Types
+1. Mental Health Practitioner
+1. Dentist
+1. Chiropractor
+1. OB/GYN, Midwife, and/or Doula
+1. Massage Therapist
+1. Acupuncturist
+1. Other Provider Types
 
 ### orientation
 
