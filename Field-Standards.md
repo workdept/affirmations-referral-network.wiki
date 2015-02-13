@@ -48,7 +48,112 @@ Choose one of the following options below, and enter it exactly. If a provider i
 1. Transgender (male to female)
 1. Two-spirit
 
+### race
+
+Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Asian; White_
+
+1. American Indian or Alaska Native
+1. Asian
+1. Black or African American
+1. Hispanic or Latino/a
+1. Middle Eastern/Arab
+1. Native Hawaiian or Pacific Islander
+1. White
+1. Jewish
+
+### languages
+
+Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _English; Spanish_
+
+1. English
+1. Arabic
+1. Spanish
+1. French
+1. German
+1. Hebrew
+1. Yiddish
+1. Urdi
+
+### county
+
+Choose one of the following options below, and enter it exactly.
+
+1. Oakland
+1. Wayne
+1. Macomb
+1. Washtenaw
+1. St. Clair
+1. Monroe
+
+### street address
+
+Enter the street address using proper capitalization, and use a comma if there is a suit or unit number. Example: _29895 Greenfield, Suite 104B_
+
+### city
+
+Enter the city using proper capitalization.
+
+### state
+
+Enter the state abbreviation. In our case: _MI_
+
+### zip
+
+Enter the five-digit zip code.
+
+### office hours
+
+Enter the details of this provider's office hours. This field is flexible, but you should follow consistent conventions. Use commas as needed. Example: _Home calls by appointment_
+
+### near bus
+
+Is this provider near a bus line? Enter one of the options below:
+
+1. TRUE
+1. FALSE
+
+## nearby bus lines
+
+If you entered TRUE for the field above, enter the bus system and route number here. Examples below:
+
+_SMART 710_
+_TheRide Ann Arbor 2, 4_
+_DDOT 22_
+
+### mailing street addr
+
+### mailing city
+
+### mailing state
+
+### mailing zip
+
+### phone
+
+Enter one phone number using the following format: _(248) 543-5111_
+
+### website
+
+Enter one website address, without http://. Example: _www.christinecantrell.com_
+
+### email
+
+Enter one email address. Example: _address@mattsweet.com_
+
+## insurances accepted
+
+Enter a list of insurance plans this provider accepts. This field is flexible, but you should follow consistent conventions. Use commas as needed. Example: _Blue Cross Complete, Meridian, Aetna/Cofinity, BCBS Traditional_. If no insurance is accepted, enter _None_
+
+## low income
+
+Does this provider offer low-income accommodations? Enter one of the options below:
+
+1. TRUE
+1. FALSE
+
 ### specialties
+
+Choose one or more of the options options below, and enter them exactly. If a provider offers more than one specialty, use a semicolon in between each. Example: _Marriage/Relationship Issues; Depression; Substance abuse_
 
 1. Gender identity issues
 1. Lesbian issues
@@ -70,49 +175,16 @@ Choose one of the following options below, and enter it exactly. If a provider i
 1. Marriage/relationships issues
 1. Family issues
 
-### county
-
-1. Oakland
-1. Wayne
-1. Macomb
-1. Washtenaw
-1. St. Clair
-1. Monroe
+### trainings
 
 
-**race**
+### completed_cultural_competency_training
 
-1. American Indian or Alaska Native
-1. Asian
-1. Black or African American
-1. Hispanic or Latino/a
-1. Middle Eastern/Arab
-1. Native Hawaiian or Pacific Islander
-1. White
-1. Jewish
-
-**languages**
-
-1. English
-1. Arabic
-1. Spanish
-1. French
-1. German
-1. Hebrew
-1. Yiddish
-1. Urdi
-
-**near_bus**
+Has this provider completed Affirmations' cultural competency training(s) for health providers? Enter one of the options below:
 
 1. TRUE
 1. FALSE
 
-**completed_cultural_competency_training**
+### affirmations trainings
 
-1. TRUE
-1. FALSE
-
-**low_income**
-
-1. TRUE
-1. FALSE
+### comments
