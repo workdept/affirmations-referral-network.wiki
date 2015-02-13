@@ -2,15 +2,15 @@ All distinct values should be separated by a semicolon ( ; ). For example: "Gend
 
 When editing the spreadsheet that fuels this site, it's important to conform to standards in some key fields. These standards are listed below. As you edit, make sure to use these options exactly, including the correct case.
 
-**provider name**
+### provider name
 
 Use proper capitalization, and include a comma before any professional identifiers. Example: _Steven J. Hanley, Ph.D._
 
-**agency name**
+### agency name
 
 Use proper capitalization.
 
-**type**
+### type
 
 Choose one of the following options below, and enter it exactly. If a provider is more than one type, use a semicolon in between each. Example: _Mental Health Practitioner; Specialist_
 
@@ -24,7 +24,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 8. Acupuncturist
 9. Specialist
 
-**orientation**
+### orientation
 
 Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Gay/Lesbian; Queer_
 
@@ -35,7 +35,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 1. Queer
 1. Same Gender Loving
 
-**sex gender identity**
+### sex gender identity
 
 Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Genderqueer; Two-spirit_
 
@@ -48,7 +48,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 1. Transgender (male to female)
 1. Two-spirit
 
-**specialties**
+### specialties
 
 1. Gender identity issues
 1. Lesbian issues
@@ -70,7 +70,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 1. Marriage/relationships issues
 1. Family issues
 
-**county**
+### county
 
 1. Oakland
 1. Wayne
