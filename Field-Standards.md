@@ -122,11 +122,19 @@ _DDOT 22_
 
 ### mailing street addr
 
+This is for your internal records, and not public.
+
 ### mailing city
+
+This is for your internal records, and not public.
 
 ### mailing state
 
+This is for your internal records, and not public.
+
 ### mailing zip
+
+This is for your internal records, and not public.
 
 ### phone
 
@@ -138,7 +146,7 @@ Enter one website address, without http://. Example: _www.christinecantrell.com_
 
 ### email
 
-Enter one email address. Example: _address@mattsweet.com_
+Enter one email address. This is for your internal records, and not public. Example: _address@mattsweet.com_
 
 ### insurances accepted
 
@@ -191,3 +199,5 @@ Has this provider completed Affirmations' cultural competency training(s) for he
 Enter brief information about this provider's trainings from Affirmations. This field is flexible, but you should follow consistent conventions. Use commas as needed. Example: _Clinical Issues & Gender Identity, Spring 2014_
 
 ### comments
+
+This is a flexible field to enter additional information about a provider. Keep it short, relevant, and important.
