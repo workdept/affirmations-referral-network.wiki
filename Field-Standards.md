@@ -116,9 +116,7 @@ Is this provider near a bus line? Enter one of the options below:
 
 If you entered TRUE for the field above, enter the bus system and route number here. Examples below:
 
-_SMART 710_  
-_TheRide Ann Arbor 2, 4_  
-_DDOT 22_  
+_SMART 710, TheRide Ann Arbor 2, 4, DDOT 22_  
 
 ### mailing street addr
 
