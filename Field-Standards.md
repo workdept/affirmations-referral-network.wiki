@@ -160,25 +160,21 @@ Does this provider offer low-income accommodations? Enter one of the options bel
 
 Choose one or more of the options options below, and enter them exactly. If a provider offers more than one specialty, use a semicolon in between each. Example: _Marriage/Relationship Issues; Depression; Substance abuse_
 
-1. Gender identity issues
-1. Lesbian issues
-1. Gay issues
-1. Queer issues
-1. Bisexual issues
-1. Addiction issues
-1. Marriage/relationships issues
-1. Family issues
-1. Sexual assault
-1. Intimate partner violence/domestic violence
-1. Substance abuse
-1. Eating disorders
-1. Anxiety/panic
-1. Chronic illness
+1. Gender Identity
+1. Sexual Orientation
+1. Addiction/Substance Abuse
+1. Marriage/Relationships
+1. Family Dynamics
+1. Pediatrics
+1. Sexual Assault
+1. Intimate Partner Violence/Domestic Violence
+1. Eating Disorders
+1. Chronic Conditions
 1. HIV/AIDS
-1. Depression
-1. Grief/loss
-1. Prescribe PrEP
-1. Prescribe hormones
+1. Depression/Anxiety
+1. Grief/Loss
+1. Prescribes PrEP
+1. Prescribes hormones
 
 ### trainings
 
