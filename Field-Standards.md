@@ -116,9 +116,9 @@ Is this provider near a bus line? Enter one of the options below:
 
 If you entered TRUE for the field above, enter the bus system and route number here. Examples below:
 
-_SMART 710_
-_TheRide Ann Arbor 2, 4_
-_DDOT 22_
+_SMART 710_  
+_TheRide Ann Arbor 2, 4_  
+_DDOT 22_  
 
 ### mailing street addr
 
@@ -140,11 +140,11 @@ Enter one website address, without http://. Example: _www.christinecantrell.com_
 
 Enter one email address. Example: _address@mattsweet.com_
 
-## insurances accepted
+### insurances accepted
 
 Enter a list of insurance plans this provider accepts. This field is flexible, but you should follow consistent conventions. Use commas as needed. Example: _Blue Cross Complete, Meridian, Aetna/Cofinity, BCBS Traditional_. If no insurance is accepted, enter _None_
 
-## low income
+### low income
 
 Does this provider offer low-income accommodations? Enter one of the options below:
 
