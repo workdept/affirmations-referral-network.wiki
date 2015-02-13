@@ -12,7 +12,7 @@ Use proper capitalization.
 
 ### type
 
-Choose one of the following options below, and enter it exactly. If a provider is more than one type, use a semicolon in between each. Example: _Mental Health Practitioner; Specialist_
+Choose one of the options below, and enter it exactly. If a provider is more than one type, use a semicolon in between each. Example: _Mental Health Practitioner; Specialist_
 
 1. Physician
 2. Mental health practitioner
@@ -26,7 +26,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 
 ### orientation
 
-Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Gay/Lesbian; Queer_
+Choose one of the options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Gay/Lesbian; Queer_
 
 1. Biesexual/Biattractional
 1. Gay/Lesbian
@@ -37,7 +37,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 
 ### sex gender identity
 
-Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Genderqueer; Two-spirit_
+Choose one of the options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Genderqueer; Two-spirit_
 
 1. Female
 1. Genderqueer
@@ -50,7 +50,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 
 ### race
 
-Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Asian; White_
+Choose one of the options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _Asian; White_
 
 1. American Indian or Alaska Native
 1. Asian
@@ -63,7 +63,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 
 ### languages
 
-Choose one of the following options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _English; Spanish_
+Choose one of the options below, and enter it exactly. If a provider is more than one orientation, use a semicolon in between each. Example: _English; Spanish_
 
 1. English
 1. Arabic
@@ -76,7 +76,7 @@ Choose one of the following options below, and enter it exactly. If a provider i
 
 ### county
 
-Choose one of the following options below, and enter it exactly.
+Choose one of the options below, and enter it exactly.
 
 1. Oakland
 1. Wayne
@@ -87,7 +87,7 @@ Choose one of the following options below, and enter it exactly.
 
 ### street address
 
-Enter the street address using proper capitalization, and use a comma if there is a suit or unit number. Example: _29895 Greenfield, Suite 104B_
+Enter the street address using proper capitalization, and use a comma if there is a suite or unit number. Example: _29895 Greenfield, Suite 104B_
 
 ### city
 
@@ -112,7 +112,7 @@ Is this provider near a bus line? Enter one of the options below:
 1. TRUE
 1. FALSE
 
-## nearby bus lines
+### nearby bus lines
 
 If you entered TRUE for the field above, enter the bus system and route number here. Examples below:
 
