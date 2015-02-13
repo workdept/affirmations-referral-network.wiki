@@ -177,6 +177,7 @@ Choose one or more of the options options below, and enter them exactly. If a pr
 
 ### trainings
 
+Enter brief information about this provider's relevant trainings. This field is flexible, but you should follow consistent conventions. Use commas as needed. Example: _Emotional Freedom Technique (EFT)_
 
 ### completed_cultural_competency_training
 
@@ -186,5 +187,7 @@ Has this provider completed Affirmations' cultural competency training(s) for he
 1. FALSE
 
 ### affirmations trainings
+
+Enter brief information about this provider's trainings from Affirmations. This field is flexible, but you should follow consistent conventions. Use commas as needed. Example: _Clinical Issues & Gender Identity, Spring 2014_
 
 ### comments
